@@ -1,0 +1,10 @@
+parameters1.dat
+2026-11-27
+shartpence
+LISA sequential baseline test
+12345
+0.1
+100000
+2500.0
+200.0
+0
